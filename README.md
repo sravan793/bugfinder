@@ -17,4 +17,4 @@ Describe a bug the way you'd tell a friend. BugFinder asks 3 to 5 follow-up ques
 
 ## Built with
 
-Designed and built by [Sravan Samudrala](https://github.com/sravan793) using [Manus AI](https://manus.im).
+Designed and built by [Sravan Samudrala](https://github.com/sravan793)
